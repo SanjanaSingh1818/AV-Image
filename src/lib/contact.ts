@@ -1,6 +1,6 @@
 export const CONTACT = {
   name: "Apoorva Verma",
-  email: "ic.apoorva@gmail.com",
+  email: "c.apoorva@gmail.com",
   phone: "+91 93192 49292",
   phoneRaw: "+919319249292",
   whatsappNumber: "919319249292",

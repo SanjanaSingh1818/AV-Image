@@ -5,7 +5,7 @@ import logo from "@/assets/logo.png";
 
 const navItems = [
   { to: "/", label: "Home" },
-  { to: "/about", label: "About" },
+  { to: "/apoorva-verma-image-consultant-delhi-ncr", label: "About" },
   { to: "/services", label: "Services" },
   { to: "/gallery", label: "Gallery" },
   { to: "/social", label: "Social" },

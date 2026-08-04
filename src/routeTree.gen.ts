@@ -9,33 +9,21 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as SocialRouteImport } from './routes/social'
-import { Route as ServicesRouteImport } from './routes/services'
-import { Route as GalleryRouteImport } from './routes/gallery'
-import { Route as ContactRouteImport } from './routes/contact'
-import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as ApoorvaVermaImageConsultantDelhiNcrRouteImport } from './routes/apoorva-verma-image-consultant-delhi-ncr'
+import { Route as BestImageConsultantInDelhiNcrApoorvaVermaRouteImport } from './routes/best-image-consultant-in-delhi-ncr-apoorva-verma'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as CorporateSoftSkillsTrainerDelhiRouteImport } from './routes/corporate-soft-skills-trainer-delhi'
+import { Route as GalleryRouteImport } from './routes/gallery'
+import { Route as ServicesRouteImport } from './routes/services'
+import { Route as SocialRouteImport } from './routes/social'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 
-const SocialRoute = SocialRouteImport.update({
-  id: '/social',
-  path: '/social',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ServicesRoute = ServicesRouteImport.update({
-  id: '/services',
-  path: '/services',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const GalleryRoute = GalleryRouteImport.update({
-  id: '/gallery',
-  path: '/gallery',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ContactRoute = ContactRouteImport.update({
-  id: '/contact',
-  path: '/contact',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AboutRoute = AboutRouteImport.update({
@@ -43,9 +31,42 @@ const AboutRoute = AboutRouteImport.update({
   path: '/about',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const ApoorvaVermaImageConsultantDelhiNcrRoute =
+  ApoorvaVermaImageConsultantDelhiNcrRouteImport.update({
+    id: '/apoorva-verma-image-consultant-delhi-ncr',
+    path: '/apoorva-verma-image-consultant-delhi-ncr',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const BestImageConsultantInDelhiNcrApoorvaVermaRoute =
+  BestImageConsultantInDelhiNcrApoorvaVermaRouteImport.update({
+    id: '/best-image-consultant-in-delhi-ncr-apoorva-verma',
+    path: '/best-image-consultant-in-delhi-ncr-apoorva-verma',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CorporateSoftSkillsTrainerDelhiRoute =
+  CorporateSoftSkillsTrainerDelhiRouteImport.update({
+    id: '/corporate-soft-skills-trainer-delhi',
+    path: '/corporate-soft-skills-trainer-delhi',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const GalleryRoute = GalleryRouteImport.update({
+  id: '/gallery',
+  path: '/gallery',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesRoute = ServicesRouteImport.update({
+  id: '/services',
+  path: '/services',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SocialRoute = SocialRouteImport.update({
+  id: '/social',
+  path: '/social',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BlogIndexRoute = BlogIndexRouteImport.update({
@@ -62,7 +83,10 @@ const BlogSlugRoute = BlogSlugRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/apoorva-verma-image-consultant-delhi-ncr': typeof ApoorvaVermaImageConsultantDelhiNcrRoute
+  '/best-image-consultant-in-delhi-ncr-apoorva-verma': typeof BestImageConsultantInDelhiNcrApoorvaVermaRoute
   '/contact': typeof ContactRoute
+  '/corporate-soft-skills-trainer-delhi': typeof CorporateSoftSkillsTrainerDelhiRoute
   '/gallery': typeof GalleryRoute
   '/services': typeof ServicesRoute
   '/social': typeof SocialRoute
@@ -72,7 +96,10 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/apoorva-verma-image-consultant-delhi-ncr': typeof ApoorvaVermaImageConsultantDelhiNcrRoute
+  '/best-image-consultant-in-delhi-ncr-apoorva-verma': typeof BestImageConsultantInDelhiNcrApoorvaVermaRoute
   '/contact': typeof ContactRoute
+  '/corporate-soft-skills-trainer-delhi': typeof CorporateSoftSkillsTrainerDelhiRoute
   '/gallery': typeof GalleryRoute
   '/services': typeof ServicesRoute
   '/social': typeof SocialRoute
@@ -83,7 +110,10 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/apoorva-verma-image-consultant-delhi-ncr': typeof ApoorvaVermaImageConsultantDelhiNcrRoute
+  '/best-image-consultant-in-delhi-ncr-apoorva-verma': typeof BestImageConsultantInDelhiNcrApoorvaVermaRoute
   '/contact': typeof ContactRoute
+  '/corporate-soft-skills-trainer-delhi': typeof CorporateSoftSkillsTrainerDelhiRoute
   '/gallery': typeof GalleryRoute
   '/services': typeof ServicesRoute
   '/social': typeof SocialRoute
@@ -95,7 +125,10 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/about'
+    | '/apoorva-verma-image-consultant-delhi-ncr'
+    | '/best-image-consultant-in-delhi-ncr-apoorva-verma'
     | '/contact'
+    | '/corporate-soft-skills-trainer-delhi'
     | '/gallery'
     | '/services'
     | '/social'
@@ -105,7 +138,10 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/about'
+    | '/apoorva-verma-image-consultant-delhi-ncr'
+    | '/best-image-consultant-in-delhi-ncr-apoorva-verma'
     | '/contact'
+    | '/corporate-soft-skills-trainer-delhi'
     | '/gallery'
     | '/services'
     | '/social'
@@ -115,7 +151,10 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/about'
+    | '/apoorva-verma-image-consultant-delhi-ncr'
+    | '/best-image-consultant-in-delhi-ncr-apoorva-verma'
     | '/contact'
+    | '/corporate-soft-skills-trainer-delhi'
     | '/gallery'
     | '/services'
     | '/social'
@@ -126,7 +165,10 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
+  ApoorvaVermaImageConsultantDelhiNcrRoute: typeof ApoorvaVermaImageConsultantDelhiNcrRoute
+  BestImageConsultantInDelhiNcrApoorvaVermaRoute: typeof BestImageConsultantInDelhiNcrApoorvaVermaRoute
   ContactRoute: typeof ContactRoute
+  CorporateSoftSkillsTrainerDelhiRoute: typeof CorporateSoftSkillsTrainerDelhiRoute
   GalleryRoute: typeof GalleryRoute
   ServicesRoute: typeof ServicesRoute
   SocialRoute: typeof SocialRoute
@@ -136,32 +178,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/social': {
-      id: '/social'
-      path: '/social'
-      fullPath: '/social'
-      preLoaderRoute: typeof SocialRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/services': {
-      id: '/services'
-      path: '/services'
-      fullPath: '/services'
-      preLoaderRoute: typeof ServicesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/gallery': {
-      id: '/gallery'
-      path: '/gallery'
-      fullPath: '/gallery'
-      preLoaderRoute: typeof GalleryRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/contact': {
-      id: '/contact'
-      path: '/contact'
-      fullPath: '/contact'
-      preLoaderRoute: typeof ContactRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/about': {
@@ -171,11 +192,53 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AboutRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/apoorva-verma-image-consultant-delhi-ncr': {
+      id: '/apoorva-verma-image-consultant-delhi-ncr'
+      path: '/apoorva-verma-image-consultant-delhi-ncr'
+      fullPath: '/apoorva-verma-image-consultant-delhi-ncr'
+      preLoaderRoute: typeof ApoorvaVermaImageConsultantDelhiNcrRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/best-image-consultant-in-delhi-ncr-apoorva-verma': {
+      id: '/best-image-consultant-in-delhi-ncr-apoorva-verma'
+      path: '/best-image-consultant-in-delhi-ncr-apoorva-verma'
+      fullPath: '/best-image-consultant-in-delhi-ncr-apoorva-verma'
+      preLoaderRoute: typeof BestImageConsultantInDelhiNcrApoorvaVermaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/corporate-soft-skills-trainer-delhi': {
+      id: '/corporate-soft-skills-trainer-delhi'
+      path: '/corporate-soft-skills-trainer-delhi'
+      fullPath: '/corporate-soft-skills-trainer-delhi'
+      preLoaderRoute: typeof CorporateSoftSkillsTrainerDelhiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/gallery': {
+      id: '/gallery'
+      path: '/gallery'
+      fullPath: '/gallery'
+      preLoaderRoute: typeof GalleryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services': {
+      id: '/services'
+      path: '/services'
+      fullPath: '/services'
+      preLoaderRoute: typeof ServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/social': {
+      id: '/social'
+      path: '/social'
+      fullPath: '/social'
+      preLoaderRoute: typeof SocialRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog/': {
@@ -198,7 +261,12 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
+  ApoorvaVermaImageConsultantDelhiNcrRoute:
+    ApoorvaVermaImageConsultantDelhiNcrRoute,
+  BestImageConsultantInDelhiNcrApoorvaVermaRoute:
+    BestImageConsultantInDelhiNcrApoorvaVermaRoute,
   ContactRoute: ContactRoute,
+  CorporateSoftSkillsTrainerDelhiRoute: CorporateSoftSkillsTrainerDelhiRoute,
   GalleryRoute: GalleryRoute,
   ServicesRoute: ServicesRoute,
   SocialRoute: SocialRoute,

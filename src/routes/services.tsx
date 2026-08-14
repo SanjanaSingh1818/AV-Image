@@ -10,11 +10,11 @@ export const Route = createFileRoute("/services")({
       { name: "description", content: "Corporate soft skills, executive presence, image management, communication, etiquette, leadership and professional growth training by Apoorva Verma." },
       { property: "og:title", content: "Services — Apoorva Verma" },
       { property: "og:description", content: "Training modules and specialized corporate offerings." },
-      { property: "og:url", content: "https://av-image.vercel.app/services" },
+      { property: "og:url", content: "https://avimagemanagement.com/services" },
       { property: "og:image", content: SITE_IMAGES.og },
       { name: "twitter:image", content: SITE_IMAGES.og },
     ],
-    links: [{ rel: "canonical", href: "https://av-image.vercel.app/services" }],
+    links: [{ rel: "canonical", href: "https://avimagemanagement.com/services" }],
   }),
   component: Services,
 });

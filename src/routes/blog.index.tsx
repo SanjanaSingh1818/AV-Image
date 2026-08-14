@@ -9,11 +9,11 @@ export const Route = createFileRoute("/blog/")({
     meta: [
       { title: "Journal — Corporate Training & Image Management Insights" },
       { name: "description", content: "Field notes on soft skills, image management, executive presence, communication and workplace etiquette by Apoorva Verma." },
-      { property: "og:url", content: "https://av-image.vercel.app/blog" },
+      { property: "og:url", content: "https://avimagemanagement.com/blog" },
       { property: "og:image", content: SITE_IMAGES.og },
       { name: "twitter:image", content: SITE_IMAGES.og },
     ],
-    links: [{ rel: "canonical", href: "https://av-image.vercel.app/blog" }],
+    links: [{ rel: "canonical", href: "https://avimagemanagement.com/blog" }],
   }),
   component: Blog,
 });

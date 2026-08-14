@@ -15,7 +15,7 @@ import { SITE_IMAGES } from "@/lib/images";
 
 import appCss from "../styles.css?url";
 
-const SITE_URL = "https://av-image.vercel.app";
+const SITE_URL = "https://avimagemanagement.com";
 const SITE_TITLE = "Apoorva Verma — Image Consultant & Soft Skills Trainer";
 const SITE_DESCRIPTION =
   "Certified image consultant, soft skills trainer and CELTA-certified English language trainer for corporate teams, institutions and professionals.";
@@ -57,6 +57,11 @@ const serviceJsonLd = {
   logo: `${SITE_URL}${SITE_IMAGES.favicon}`,
   description: SITE_DESCRIPTION,
   founder: { "@id": `${SITE_URL}/#person` },
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Delhi",
+    addressCountry: "IN",
+  },
   areaServed: ["Delhi", "India", "Online"],
   email: CONTACT.email,
   telephone: CONTACT.phone,
@@ -160,8 +165,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:image", content: OG_IMAGE },
       { property: "og:image:secure_url", content: OG_IMAGE },
       { property: "og:image:type", content: "image/jpeg" },
-      { property: "og:image:width", content: "1080" },
-      { property: "og:image:height", content: "1920" },
+      { property: "og:image:width", content: "720" },
+      { property: "og:image:height", content: "1280" },
       { property: "og:image:alt", content: "Apoorva Verma, founder of A.V Image Management" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: SITE_TITLE },

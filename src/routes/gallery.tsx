@@ -10,11 +10,11 @@ export const Route = createFileRoute("/gallery")({
       { name: "description", content: "Awards, achievements, speaking engagements and press features for image consultant Apoorva Verma." },
       { property: "og:title", content: "Gallery — Apoorva Verma" },
       { property: "og:description", content: "Awards, recognitions and milestones." },
-      { property: "og:url", content: "https://av-image.vercel.app/gallery" },
+      { property: "og:url", content: "https://avimagemanagement.com/gallery" },
       { property: "og:image", content: SITE_IMAGES.og },
       { name: "twitter:image", content: SITE_IMAGES.og },
     ],
-    links: [{ rel: "canonical", href: "https://av-image.vercel.app/gallery" }],
+    links: [{ rel: "canonical", href: "https://avimagemanagement.com/gallery" }],
   }),
   component: Gallery,
 });

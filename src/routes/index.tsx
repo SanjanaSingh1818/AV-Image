@@ -9,11 +9,11 @@ export const Route = createFileRoute("/")({
     meta: [
           { title: "Apoorva Verma — Image Consultant & Soft Skills Trainer" },
           { name: "description", content: "Certified image consultant, soft skills trainer and CELTA-certified English language trainer helping professionals lead with presence, confidence and credibility." },
-          { property: "og:url", content: "https://av-image.vercel.app/" },
+          { property: "og:url", content: "https://avimagemanagement.com/" },
           { property: "og:image", content: SITE_IMAGES.og },
           { name: "twitter:image", content: SITE_IMAGES.og },
         ],
-    links: [{ rel: "canonical", href: "https://av-image.vercel.app/" }],
+    links: [{ rel: "canonical", href: "https://avimagemanagement.com/" }],
   }),
   component: Home,
 });
@@ -110,7 +110,7 @@ function Home() {
             role plays, reflection and real-time feedback for corporate teams, retail staff,
             students, educators and client-facing professionals.
           </p>
-          <Link to="/about" className="glass-btn rounded-full px-7 py-3 text-sm uppercase tracking-widest inline-flex items-center gap-2">
+          <Link to="/apoorva-verma-image-consultant-delhi-ncr" className="glass-btn rounded-full px-7 py-3 text-sm uppercase tracking-widest inline-flex items-center gap-2">
             My Story <ArrowRight size={14}/>
           </Link>
         </div>

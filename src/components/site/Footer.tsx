@@ -6,7 +6,7 @@ import { SITE_IMAGES } from "@/lib/images";
 export function Footer() {
   return (
     <footer className="relative mt-32 border-t border-primary/20 glass-strong">
-      <div className="mx-auto max-w-7xl px-6 py-16 grid gap-12 md:grid-cols-4">
+      <div className="mx-auto max-w-7xl px-6 py-16 grid gap-12 md:grid-cols-5">
         <div className="md:col-span-2">
           <img src={SITE_IMAGES.secondary} alt="Apoorva Verma" className="h-20 w-auto object-contain mb-4" />
           <p className="text-sm text-muted-foreground max-w-md leading-relaxed">
@@ -22,12 +22,19 @@ export function Footer() {
         <div>
           <h4 className="text-primary text-sm tracking-widest uppercase mb-4">Explore</h4>
           <ul className="space-y-2 text-sm text-muted-foreground">
-            <li><Link to="/about" className="gold-underline">About</Link></li>
+            <li><Link to="/apoorva-verma-image-consultant-delhi-ncr" className="gold-underline">About</Link></li>
             <li><Link to="/services" className="gold-underline">Services</Link></li>
             <li><Link to="/gallery" className="gold-underline">Gallery</Link></li>
             <li><Link to="/social" className="gold-underline">Social</Link></li>
             <li><Link to="/blog" className="gold-underline">Journal</Link></li>
             <li><Link to="/contact" className="gold-underline">Reach Out</Link></li>
+          </ul>
+        </div>
+        <div>
+          <h4 className="text-primary text-sm tracking-widest uppercase mb-4">Delhi NCR</h4>
+          <ul className="space-y-2 text-sm text-muted-foreground">
+            <li><Link to="/best-image-consultant-in-delhi-ncr-apoorva-verma" className="gold-underline">Best Image Consultant in Delhi NCR</Link></li>
+            <li><Link to="/corporate-soft-skills-trainer-delhi" className="gold-underline">Corporate Trainer in Delhi</Link></li>
           </ul>
         </div>
         <div>

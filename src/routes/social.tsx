@@ -11,11 +11,11 @@ export const Route = createFileRoute("/social")({
       { name: "description", content: "Follow Apoorva Verma on Instagram and LinkedIn. Recent posts, behind-the-scenes and styling insights." },
       { property: "og:title", content: "Follow Apoorva Verma" },
       { property: "og:description", content: "Latest posts and updates from Instagram and LinkedIn." },
-      { property: "og:url", content: "https://av-image.vercel.app/social" },
+      { property: "og:url", content: "https://avimagemanagement.com/social" },
       { property: "og:image", content: SITE_IMAGES.og },
       { name: "twitter:image", content: SITE_IMAGES.og },
     ],
-    links: [{ rel: "canonical", href: "https://av-image.vercel.app/social" }],
+    links: [{ rel: "canonical", href: "https://avimagemanagement.com/social" }],
   }),
   component: Social,
 });

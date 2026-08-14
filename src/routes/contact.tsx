@@ -8,11 +8,11 @@ export const Route = createFileRoute("/contact")({
     meta: [
       { title: "Contact & Book — Apoorva Verma" },
       { name: "description", content: "Book an image consultation with Apoorva Verma via WhatsApp, email or phone." },
-      { property: "og:url", content: "https://av-image.vercel.app/contact" },
+      { property: "og:url", content: "https://avimagemanagement.com/contact" },
       { property: "og:image", content: SITE_IMAGES.og },
       { name: "twitter:image", content: SITE_IMAGES.og },
     ],
-    links: [{ rel: "canonical", href: "https://av-image.vercel.app/contact" }],
+    links: [{ rel: "canonical", href: "https://avimagemanagement.com/contact" }],
   }),
   component: Contact,
 });

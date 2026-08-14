@@ -19,7 +19,7 @@ export const Route = createFileRoute("/blog/$slug")({
           { property: "og:title", content: loaderData.post.title },
           { property: "og:description", content: loaderData.post.excerpt },
           { property: "og:type", content: "article" },
-          { property: "og:url", content: `https://av-image.vercel.app/blog/${loaderData.post.slug}` },
+          { property: "og:url", content: `https://avimagemanagement.com/blog/${loaderData.post.slug}` },
           { property: "og:image", content: SITE_IMAGES.og },
           { property: "article:author", content: loaderData.post.author },
           { property: "article:published_time", content: loaderData.post.date },
@@ -29,7 +29,7 @@ export const Route = createFileRoute("/blog/$slug")({
         ]
       : [],
     links: loaderData
-      ? [{ rel: "canonical", href: `https://av-image.vercel.app/blog/${loaderData.post.slug}` }]
+      ? [{ rel: "canonical", href: `https://avimagemanagement.com/blog/${loaderData.post.slug}` }]
       : [],
   }),
   notFoundComponent: () => (
@@ -80,9 +80,11 @@ function Post() {
     headline: post.title,
     description: post.excerpt,
     image: SITE_IMAGES.og,
-    author: { "@type": "Person", name: post.author },
+    author: { "@id": "https://avimagemanagement.com/#person" },
+    publisher: { "@id": "https://avimagemanagement.com/#business" },
     datePublished: post.date,
-    mainEntityOfPage: `https://av-image.vercel.app/blog/${post.slug}`,
+    dateModified: post.date,
+    mainEntityOfPage: `https://avimagemanagement.com/blog/${post.slug}`,
   };
 
   return (

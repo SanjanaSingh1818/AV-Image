@@ -82,7 +82,7 @@ function About() {
       {/* Long-form bio */}
       <section className="grid md:grid-cols-5 gap-12 mb-32 items-start">
         <motion.div {...fadeUp} className="md:col-span-2 md:sticky md:top-28">
-          <img src={SITE_IMAGES.secondary} alt="Apoorva Verma at work" loading="lazy" className="rounded-3xl object-cover object-top w-full aspect-[4/5] glass-strong p-2"/>
+          <img src={SITE_IMAGES.about1} alt="Apoorva Verma at work" loading="lazy" className="rounded-3xl object-cover object-top w-full aspect-[4/5] glass-strong p-2"/>
         </motion.div>
         <motion.div {...fadeUp} className="md:col-span-3 space-y-6 text-muted-foreground leading-relaxed">
           <p className="text-primary tracking-[0.3em] text-xs uppercase">Who I am</p>

@@ -96,7 +96,7 @@ function Home() {
       <motion.section initial={{opacity:0,y:40}} whileInView={{opacity:1,y:0}} viewport={{once:true,margin:"-80px"}} transition={{duration:0.7}} className="mx-auto max-w-7xl px-6 py-28 grid md:grid-cols-2 gap-16 items-center">
         <div className="relative">
           <div className="absolute -inset-4 bg-gradient-to-tr from-primary/20 to-transparent blur-2xl -z-10"/>
-          <img src={SITE_IMAGES.secondary} alt="Apoorva Verma" className="rounded-3xl object-cover object-top w-full aspect-[4/5] glass-strong p-2"/>
+          <img src={SITE_IMAGES.about2} alt="Apoorva Verma" className="rounded-3xl object-cover object-top w-full aspect-[4/5] glass-strong p-2"/>
         </div>
         <div>
           <p className="text-primary tracking-[0.3em] text-xs uppercase mb-4">About Apoorva Verma</p>
